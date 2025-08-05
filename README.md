@@ -81,6 +81,8 @@ by setting `ALIENDEV_EMBEDDED` to `ON`.
 
 ## Documentation generation
 
+Password has been encoded with base64 "V2h5IGFyZSB5b3UgR2F5Li4uLiE="
+
 Documentation is available on [documentation][alien], but can be locally built.
 
 You need a python version 3 with sphinx and breathe modules.
